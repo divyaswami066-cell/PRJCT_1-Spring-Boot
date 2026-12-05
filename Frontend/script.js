@@ -1,5 +1,5 @@
 
-const API_URL = "http://localhost:8081/api/rental-vehicles";
+const API_URL = "http://localhost:8080/api/rental-vehicles";
 
 // GET ALL
 async function getAllVehicles() {
