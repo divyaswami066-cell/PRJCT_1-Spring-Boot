@@ -1,0 +1,80 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Vehicle Rental Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Vehicle Rental Management</h1>
+        <p class="subtitle">Manage Your Rental Vehicles</p>
+
+        <div class="form-box">
+            <h2>Add / Update Vehicle</h2>
+
+            <input type="number" id="vehicleId" placeholder="Vehicle ID (for update/search)">
+
+            <input type="text" id="vehicleName" placeholder="Vehicle Name">
+
+            <input type="text" id="brand" placeholder="Brand">
+
+            <input type="text" id="fuelType" placeholder="Fuel Type">
+
+            <input type="text" id="registrationNumber" placeholder="Registration Number">
+
+            <input type="number" id="rentPerDay" placeholder="Rent Per Day">
+
+            <input type="text" id="vehicleCategory" placeholder="Vehicle Category">
+
+            <label>
+                <input type="checkbox" id="availabilityStatus">
+                Available
+            </label>
+
+            <div class="buttons">
+                <button onclick="addVehicle()">POST - Add</button>
+                <button onclick="updateVehicle()">PUT - Update</button>
+                <button onclick="getVehicleById()">GET BY ID</button>
+                <button onclick="deleteVehicle()">DELETE</button>
+                <button onclick="clearForm()">Clear</button>
+            </div>
+        </div>
+
+        <div class="list-box">
+            <h2>All Vehicles</h2>
+
+            <button onclick="getAllVehicles()">GET - View All Vehicles</button>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Brand</th>
+                            <th>Fuel</th>
+                            <th>Registration</th>
+                            <th>Rent/Day</th>
+                            <th>Category</th>
+                            <th>Available</th>
+                        </tr>
+                    </thead>
+
+                    <tbody id="vehicleTable">
+                    </tbody>
+                </table>
+            </div>
+        </div>
+
+        <p id="message"></p>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
